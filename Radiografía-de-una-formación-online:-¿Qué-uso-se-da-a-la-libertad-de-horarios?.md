@@ -1,3 +1,5 @@
+
+
 Article: Radiografía de una formación online: ¿Qué uso se da a la libertad de horarios?  
   
 Included in book: METODOLOGÍAS ACTIVAS E INNOVACIÓN DOCENTE PARA UNA EDUCACIÓN DE CALIDAD  
@@ -11,4 +13,6 @@ Páginas: 1120
 Plaza de edición: Madrid , España  
 Idiomas: Español  
 Fecha de la edición: 2023  
-Materias: Educación  
+Materias: Educación    
+
+Database of the study: [DYKINSON_2023_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230498/DYKINSON_2023_BD.xlsx)
