@@ -7,7 +7,7 @@ Download for free at: https://www.dykinson.com/libros/el-uso-de-las-tecnologias-
 
 Edited by: Dykinson  
 ISBN: 9788411224628  
-Date: 2022 
+Date: 2022  
 Collection: Conocimiento Contemporáneo  
 Place of publication: Madrid, Spain  
 Language: Spanish
