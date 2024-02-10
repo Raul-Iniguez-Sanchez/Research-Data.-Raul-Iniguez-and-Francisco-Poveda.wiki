@@ -12,3 +12,6 @@ Colección: Conocimiento Contemporáneo
 Plaza de edición: Madrid , España  
 Idiomas: Español  
 Fecha de la edición: 2022  
+
+Database of the study: [DYKINSON_2022_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230503/DYKINSON_2022_BD.xlsx)
+
