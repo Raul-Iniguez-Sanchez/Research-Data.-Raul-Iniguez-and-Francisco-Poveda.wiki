@@ -2,7 +2,7 @@ Article: Radiografía de una formación online: ¿Qué uso se da a la libertad d
   
 Included in book: METODOLOGÍAS ACTIVAS E INNOVACIÓN DOCENTE PARA UNA EDUCACIÓN DE CALIDAD  
   
-Avalailable at: https://www.dykinson.com/libros/metodologias-activas-e-innovacion-docente-para-una-educacion-de-calidad/9788411227216/  
+Download for free at: https://www.dykinson.com/libros/metodologias-activas-e-innovacion-docente-para-una-educacion-de-calidad/9788411227216/  
 
 Editorial: Dykinson  
 ISBN: 9788411227216  
