@@ -8,9 +8,9 @@ Download for free at: https://www.dykinson.com/libros/metodologias-activas-e-inn
 
 Publisher: Dykinson  
 ISBN: 9788411227216  
-Date: 2023  
-Collection: Conocimiento Contemporáneo  
+Publication Date: 2023  
+Series: Conocimiento Contemporáneo  
 Place of publication: Madrid, Spain  
 Language: Spanish   
 Subject: Education   
-Study Database: [DYKINSON_2023_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230498/DYKINSON_2023_BD.xlsx)
+Database of the study: [DYKINSON_2023_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230498/DYKINSON_2023_BD.xlsx)
