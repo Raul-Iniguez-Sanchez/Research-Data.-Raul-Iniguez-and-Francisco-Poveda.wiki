@@ -5,10 +5,10 @@ Included in book: El uso de las tecnologías de la información y la comunicaci�
 Download for free at: https://www.dykinson.com/libros/el-uso-de-las-tecnologias-de-la-informacion-y-la-comunicacion-en-el-aula-universitaria-como-consecuencia-del-coronavirus/9788411224628/  
 
 
-Edited by: Dykinson  
+Publisher: Dykinson  
 ISBN: 9788411224628  
-Date: 2022  
-Collection: Conocimiento Contemporáneo  
+Publication Date: 2022  
+Series: Conocimiento Contemporáneo  
 Place of publication: Madrid, Spain  
 Language: Spanish
  
