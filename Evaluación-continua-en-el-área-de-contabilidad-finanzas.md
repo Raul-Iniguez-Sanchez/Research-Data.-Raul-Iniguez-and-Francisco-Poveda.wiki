@@ -4,10 +4,10 @@ Included in book: Educación y sociedad: claves interdisciplinares
 
 Download for free at: https://octaedro.com/libro/educacion-y-sociedad-claves-interdisciplinares/  
 
-Edited by: Octaedro  
+Publisher: Octaedro  
 ISBN: 9788410054356  
 Reference: 16426-1  
-Date: November, 2023  
+Publication Date: November, 2023  
 
-Study database: [OCTAEDRO_2023_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230511/OCTAEDRO_2023_BD.xlsx)
+Database of the study: [OCTAEDRO_2023_BD.xlsx](https://github.com/Raul-Iniguez-Sanchez/ResearchData/files/14230511/OCTAEDRO_2023_BD.xlsx)
 
